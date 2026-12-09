@@ -66,7 +66,7 @@ void deleteRecord(std::vector<CircuitRecord>& records)
 }
 
 // Programmer's Name: LIM XIN EN | 26104879
-// Purpose：Sorts calculation records in ascending order by result value.
+// Purpose：Sorts calculation records in ascending and descending order by result value.
 void sortRecords(std::vector<CircuitRecord>& records)
 {
     int choice;
