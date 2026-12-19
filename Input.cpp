@@ -10,7 +10,8 @@ double readPositiveNumber(const std::string& prompt)
     while (true) 
     {
         std::cout << prompt;
-        if (std::cin >> value && value > 0) return value;
+        if (std::cin >> value && value > 0) 
+        return value;
         std::cout << "Invalid input. Please enter a positive number.\n";
         std::cin.clear();
         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
@@ -25,7 +26,8 @@ int readInteger(const std::string& prompt)
     while (true) 
     {
         std::cout << prompt;
-        if (std::cin >> value) return value;
+        if (std::cin >> value) 
+        return value;
         std::cout << "Invalid input. Please enter an integer.\n";
         std::cin.clear();
         std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');

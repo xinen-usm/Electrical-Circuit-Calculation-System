@@ -2,5 +2,5 @@
 2|Current|12|4|3|A
 3|Resistance|12|2|6|ohm
 4|Power|12|3|36|W
-5|CapacitiveReactance|50|100|31.831|ohm
-6|InductiveReactance|50|20|6.283|ohm
+5|CapacitiveReactance|50|100|20|ohm
+6|InductiveReactance|50|20|6.28319|ohm
